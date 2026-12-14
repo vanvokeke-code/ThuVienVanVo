@@ -1,0 +1,6 @@
+{
+  "name": "Thư Viện Văn Võ — Không Gian Tri Thức Mở",
+  "description": "Thư viện số Văn Võ: nơi kết nối và mở rộng tri thức, đọc sách trực tuyến, nghe sách nói, chia sẻ kiến thức và xây dựng cộng đồng học tập bền vững.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
